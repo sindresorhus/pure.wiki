@@ -1,4 +1,8 @@
-## Variations
+## Customizations
+
+
+
+## Inspired
 
 ### [@sapegin](https://github.com/sapegin)’s Bash Prompt
 
