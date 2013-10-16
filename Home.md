@@ -8,10 +8,31 @@
 The prompt character still turns red if the last command didn't exit with 0, but adds another magenta ❯ to show that it was the previous command that failed. (psst my colors are different ;) )
 
 replace:
-```PROMPT='%(?.%F{magenta}.%F{red})❯%f '```
+`PROMPT='%(?.%F{magenta}.%F{red})❯%f '`
 
 with:
-```PROMPT='%(?.%F{magenta}.%F{red}❯%F{magenta})❯%f '```
+`PROMPT='%(?.%F{magenta}.%F{red}❯%F{magenta})❯%f '`
+
+
+### Show current mode when using vi keybindings
+
+![prompt screenshot](https://dl.dropboxusercontent.com/s/jkco703suin3n12/Screenshot%202013-10-16%2011.41.00.png?token_hash=AAGE5YbFhYNZ8lyoyPNWXVV9PC8W4-iVg4JtYx6QnO35rw&dl=1)
+
+Add in `prompt_pure_setup()`
+
+```
+zstyle ':prezto:module:editor:info:keymap:primary'   format "❯%f"
+zstyle ':prezto:module:editor:info:keymap:alternate' format "❮%f"
+```
+
+and change the `PROMPT` line to
+
+```
+PROMPT='%(?.%F{magenta}.%F{red})${editor_info[keymap]} '
+```
+
+_It works using [prezto](https://github.com/sorin-ionescu/prezto), still looking for a generic solution_
+
 
 
 ## Inspired
