@@ -43,3 +43,11 @@ _It works using [prezto](https://github.com/sorin-ionescu/prezto), still looking
 ![prompt screenshot](https://raw.github.com/sapegin/dotfiles/master/color/squirrelsong_terminal.png)
 
 [Bash prompt](https://github.com/sapegin/dotfiles/blob/master/includes/bash_prompt.bash) and [color theme](https://github.com/sapegin/dotfiles/tree/master/color) for Terminal.app.
+
+-----
+
+### [@therealklanni](https://github.com/therealklanni)'s Purity fork
+
+![Purity screenshot](https://github.com/therealklanni/purity/raw/master/screenshot.png)
+
+[Purity](https://github.com/therealklanni/purity) is my own spin on Pure. It favors a more compact current working directory, important details on the main prompt line, and extra Git indicators (modified, staged, deleted, renamed, unmerged, and untracked items) in addition to the unique features of Pure (namely: the "pull ready" indicator and execution time feedback).
