@@ -33,7 +33,21 @@ PROMPT='%(?.%F{magenta}.%F{red})${editor_info[keymap]} '
 
 _It works using [prezto](https://github.com/sorin-ionescu/prezto), still looking for a generic solution_
 
+#### A generic way of showing current mode in vi mode
 
+Following [this guide](http://dougblack.io/words/zsh-vi-mode.html) I managed got the mode prompt
+without Prezto.
+
+```
+function zle-line-init zle-keymap-select {
+    PROMPT='%(?.%F{magenta}.%F{red})${${KEYMAP/vicmd/❮%f}/(main|viins)/❯%f} '
+    zle reset-prompt
+}
+zle -N zle-line-init
+zle -N zle-keymap-select
+```
+Put this code to your `.zshrc` or append the code to your existing `zle-line-init` and `zle-keymap-select`
+functions.
 
 ## Inspired
 
