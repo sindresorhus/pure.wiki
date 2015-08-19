@@ -49,6 +49,16 @@ zle -N zle-keymap-select
 Put this code to your `.zshrc` or append `zle reset-prompt` to your existing 
 `zle-line-init` and `zle-keymap-select` functions.
 
+### Safer symbols
+
+Pure's default symbols are cool, but if you use a limited font such as [Inconsolata](http://www.levien.com/type/myfonts/inconsolata.html) (because hey, it does look good), you'll need to change them. These worked for me on Windows:
+
+```bash
+PURE_PROMPT_SYMBOL='»'
+PURE_GIT_DOWN_ARROW='↑'
+PURE_GIT_UP_ARROW='↓'
+```
+
 ## Inspired
 
 
