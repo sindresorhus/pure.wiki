@@ -51,7 +51,7 @@ Put this code to your `.zshrc` or append `zle reset-prompt` to your existing
 
 ### Safer symbols
 
-Pure's default symbols are cool, but if you use a limited font such as [Inconsolata](http://www.levien.com/type/myfonts/inconsolata.html) (because hey, it does look good), you'll need to change them. These worked for me on Windows:
+Pure's default symbols are cool, but if you use a limited font such as [Inconsolata](http://www.levien.com/type/myfonts/inconsolata.html) (because hey, it does look good), you'll need to change them. These worked for [me](https://github.com/timdp) on Windows:
 
 ```bash
 PURE_PROMPT_SYMBOL='»'
