@@ -61,13 +61,17 @@ PURE_GIT_UP_ARROW='↓'
 
 ## Inspired
 
-
 ### [@sapegin](https://github.com/sapegin)’s Bash Prompt
 
 ![prompt screenshot](https://raw.github.com/sapegin/dotfiles/master/color/squirrelsong_terminal.png)
 
 [Bash prompt](https://github.com/sapegin/dotfiles/blob/master/includes/bash_prompt.bash) and [color theme](https://github.com/sapegin/dotfiles/tree/master/color) for Terminal.app.
 
+### [@brandonweiss](https://github.com/brandonweiss)’s Fish Prompt
+
+![Screenshot of Pure.fish](https://cloud.githubusercontent.com/assets/4727/9908269/cc5a20d8-5c47-11e5-8cb9-4d45378a60f3.png)
+
+A [Pure-inspired prompt](https://github.com/brandonweiss/pure.fish) for [fish shell](http://fishshell.com).
 -----
 
 ### [@therealklanni](https://github.com/therealklanni)'s Purity fork
