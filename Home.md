@@ -71,7 +71,7 @@ PURE_GIT_UP_ARROW='↓'
 
 ![Screenshot of Pure.fish](https://cloud.githubusercontent.com/assets/4727/9908269/cc5a20d8-5c47-11e5-8cb9-4d45378a60f3.png)
 
-A [Pure-inspired prompt](https://github.com/brandonweiss/pure.fish) for [fish shell](http://fishshell.com).
+[Pure.fish](https://github.com/brandonweiss/pure.fish) is a Pure-inspired prompt for [fish shell](http://fishshell.com).
 
 -----
 
