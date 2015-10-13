@@ -80,3 +80,17 @@ PURE_GIT_UP_ARROW='↓'
 ![Purity screenshot](https://github.com/therealklanni/purity/raw/master/screenshot.png)
 
 [Purity](https://github.com/therealklanni/purity) is my own spin on Pure. It favors a more compact current working directory, important details on the main prompt line, and extra Git indicators (modified, staged, deleted, renamed, unmerged, and untracked items) in addition to the unique features of Pure (namely: the "pull ready" indicator and execution time feedback).
+
+-----
+
+### [@rafaelrinaldi](https://github.com/rafaelrinaldi)'s Fish Prompt
+
+<img width="572" src="https://raw.githubusercontent.com/rafaelrinaldi/pure/master/screenshot.png">
+
+[`pure`](https://github.com/rafaelrinaldi/pure) is a direct port of [the original `pure` theme](https://github.com/sindresorhus/pure) to [fish shell](http://fishshell.com).  
+
+It's fast and implements all the features available on the original version, including symbols, colors and indicators (Git repository info, previous command execution time with threshold, and so on).
+
+Although the screenshot shows a light Terminal theme, it also works well with dark themes.
+
+<sup>I'm not a Fish expert by any means so feel free to [open an issue](https://github.com/rafaelrinaldi/pure/issues/new?title=%F0%9F%8D%95) and help me improve the theme.</sup>
