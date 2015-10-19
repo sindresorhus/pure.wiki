@@ -93,4 +93,4 @@ It's fast and implements all the features available on the original version, inc
 
 Although the screenshot shows a light Terminal theme, it also works well with dark themes.
 
-<sup>I'm not a Fish expert by any means so feel free to [open an issue](https://github.com/rafaelrinaldi/pure/issues/new?title=%F0%9F%8D%95) and help me improve the theme.</sup>
+<sup>Free to [open an issue](https://github.com/rafaelrinaldi/pure/issues/new?title=%F0%9F%8D%95) to help me improve the theme.</sup>
