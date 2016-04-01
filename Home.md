@@ -39,15 +39,26 @@ Following [this guide](http://dougblack.io/words/zsh-vi-mode.html) I got the mod
 without Prezto.
 
 ```
-PROMPT='%(?.%F{magenta}.%F{red})${${KEYMAP/vicmd/❮%f}/(main|viins)/❯%f} '
-function zle-line-init zle-keymap-select {
-    zle reset-prompt
+VIM_PROMPT="❯"
+PROMPT='%(?.%F{magenta}.%F{red})${VIM_PROMPT}%f '
+
+prompt_pure_update_vim_prompt() {
+    zle || {
+        print "Warning: pure_update_vim_prompt must be called when zle is active"
+        return 1
+    }
+    VIM_PROMPT=${${KEYMAP/vicmd/❮}/(main|viins)/❯}
+    zle .reset-prompt
+}
+
+function zle-line-init zle-keymap-select { 
+    prompt_pure_update_vim_prompt
 }
 zle -N zle-line-init
 zle -N zle-keymap-select
 ```
-Put this code to your `.zshrc` or append `zle reset-prompt` to your existing 
-`zle-line-init` and `zle-keymap-select` functions.
+
+Put all of this code to your `.zshrc` or, if you do not wish to replace your `zle-line-init` and `zle-keymap-select` functions, you can choose to call `prompt_pure_update_vim_prompt` from them.
 
 ### Safer symbols
 
