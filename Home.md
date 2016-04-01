@@ -44,7 +44,7 @@ PROMPT='%(?.%F{magenta}.%F{red})${VIM_PROMPT}%f '
 
 prompt_pure_update_vim_prompt() {
     zle || {
-        print "Warning: pure_update_vim_prompt must be called when zle is active"
+        print "error: pure_update_vim_prompt must be called when zle is active"
         return 1
     }
     VIM_PROMPT=${${KEYMAP/vicmd/❮}/(main|viins)/❯}
