@@ -82,6 +82,20 @@ PURE_GIT_DOWN_ARROW='↑'
 PURE_GIT_UP_ARROW='↓'
 ```
 
+### Show system time in prompt
+
+To show the current system time before the prompt symbol like
+
+![screen shot 2017-01-25 at 14 24 28](https://cloud.githubusercontent.com/assets/18574468/22292488/cc31a986-e30b-11e6-962e-3d936062fb1e.png)
+
+initialize pure with
+
+```bash
+prompt pure
+PROMPT='%F{white}%* '$PROMPT
+```
+Alternatively you can set `RPROMPT='%F{white}%*'` beforehand.
+
 ## Inspired
 
 ### [@sapegin](https://github.com/sapegin)’s Bash Prompt
