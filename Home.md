@@ -15,7 +15,9 @@ The above change would show a magenta `△` character by default, and a red `▲
 
 ### Show exit code of last command as a separate prompt character
 
-![prompt screenshot](https://dl.dropboxusercontent.com/s/u7fnv6ek79v7fg3/Screenshot%202013-10-01%2017.14.57.png?token_hash=AAEDfzElqU6g3hzD1hFlOxiexdVKW-a3KpdRKk7Rwh_g8g&dl=1)
+<p align="center">
+<img width="500" alt="Prompt screenshot" src="https://dl.dropboxusercontent.com/s/u7fnv6ek79v7fg3/Screenshot%202013-10-01%2017.14.57.png?token_hash=AAEDfzElqU6g3hzD1hFlOxiexdVKW-a3KpdRKk7Rwh_g8g&amp;dl=1">
+</p>
 
 The prompt character still turns red if the last command didn't exit with 0, but adds another magenta ❯ to show that it was the previous command that failed. (psst my colors are different ;) )
 
@@ -28,7 +30,9 @@ with:
 
 ### Show current mode when using vi keybindings
 
-![prompt screenshot](https://dl.dropboxusercontent.com/s/jkco703suin3n12/Screenshot%202013-10-16%2011.41.00.png?token_hash=AAGE5YbFhYNZ8lyoyPNWXVV9PC8W4-iVg4JtYx6QnO35rw&dl=1)
+<p align="center">
+<img width="590" alt="Prompt screenshot" src="https://dl.dropboxusercontent.com/s/jkco703suin3n12/Screenshot%202013-10-16%2011.41.00.png?token_hash=AAGE5YbFhYNZ8lyoyPNWXVV9PC8W4-iVg4JtYx6QnO35rw&amp;dl=1">
+</p>
 
 Add in `prompt_pure_setup()`
 
@@ -76,21 +80,23 @@ Put all of this code to your `.zshrc` or, if you do not wish to replace your `zl
 
 Pure's default symbols are cool, but if you use a limited font such as [Inconsolata](http://www.levien.com/type/myfonts/inconsolata.html) (because hey, it does look good), you'll need to change them. These worked for [me](https://github.com/timdp) on Windows:
 
-```bash
+```zsh
 PURE_PROMPT_SYMBOL='»'
 PURE_GIT_DOWN_ARROW='↑'
 PURE_GIT_UP_ARROW='↓'
 ```
 
-### Show system time in prompt
+### Show system time in prompt
 
 To show the current system time before the prompt symbol like
 
-![screen shot 2017-01-25 at 14 24 28](https://cloud.githubusercontent.com/assets/18574468/22292488/cc31a986-e30b-11e6-962e-3d936062fb1e.png)
+<p align="center">
+<img alt="Screenshot" src="https://cloud.githubusercontent.com/assets/18574468/22292488/cc31a986-e30b-11e6-962e-3d936062fb1e.png">
+</p>
 
-initialize pure with
+Initialize pure with:
 
-```bash
+```zsh
 prompt pure
 PROMPT='%F{white}%* '$PROMPT
 ```
@@ -100,29 +106,33 @@ Alternatively you can set `RPROMPT='%F{white}%*'` beforehand.
 
 ### [@sapegin](https://github.com/sapegin)’s Bash Prompt
 
-![prompt screenshot](https://raw.github.com/sapegin/dotfiles/master/color/squirrelsong_terminal.png)
+<p align="center">
+<img height="400" alt="Prompt screenshot" src="https://raw.github.com/sapegin/dotfiles/dd063f9c30de7d2234e8accdb5272a5cc0a3388b/color/squirrelsong_terminal.png">
+</p>
 
-[Bash prompt](https://github.com/sapegin/dotfiles/blob/master/includes/bash_prompt.bash) and [color theme](https://github.com/sapegin/dotfiles/tree/master/color) for Terminal.app.
+[Bash prompt](https://github.com/sapegin/dotfiles/blob/dd063f9c30de7d2234e8accdb5272a5cc0a3388b/includes/bash_prompt.bash) and [color theme](https://github.com/sapegin/dotfiles/tree/dd063f9c30de7d2234e8accdb5272a5cc0a3388b/color) for Terminal.app.
 
 ### [@brandonweiss](https://github.com/brandonweiss)’s Fish Prompt
 
-![Screenshot of Pure.fish](https://cloud.githubusercontent.com/assets/4727/9908269/cc5a20d8-5c47-11e5-8cb9-4d45378a60f3.png)
+<p align="center">
+<img width="500" alt="Screenshot of Pure.fish" src="https://cloud.githubusercontent.com/assets/4727/9908269/cc5a20d8-5c47-11e5-8cb9-4d45378a60f3.png">
+</p>
 
 [Pure.fish](https://github.com/brandonweiss/pure.fish) is a Pure-inspired prompt for [fish shell](http://fishshell.com).
 
------
-
 ### [@therealklanni](https://github.com/therealklanni)'s Purity fork
 
-![Purity screenshot](https://github.com/therealklanni/purity/raw/master/screenshot.png)
+<p align="center">
+<img width="500" alt="Screenshot of Pure.fish" src="https://github.com/therealklanni/purity/raw/master/screenshot.png">
+</p>
 
 [Purity](https://github.com/therealklanni/purity) is my own spin on Pure. It favors a more compact current working directory, important details on the main prompt line, and extra Git indicators (modified, staged, deleted, renamed, unmerged, and untracked items) in addition to the unique features of Pure (namely: the "pull ready" indicator and execution time feedback).
 
------
-
 ### [@rafaelrinaldi](https://github.com/rafaelrinaldi)'s Fish Prompt
 
-<img width="572" src="https://raw.githubusercontent.com/rafaelrinaldi/pure/master/screenshot.png">
+<p align="center">
+<img width="590" src="https://raw.githubusercontent.com/rafaelrinaldi/pure/master/screenshot.png">
+</p>
 
 [`pure`](https://github.com/rafaelrinaldi/pure) is a direct port of [the original `pure` theme](https://github.com/sindresorhus/pure) to [fish shell](http://fishshell.com).  
 
