@@ -102,6 +102,35 @@ PROMPT='%F{white}%* '$PROMPT
 ```
 Alternatively you can set `RPROMPT='%F{white}%*'` beforehand.
 
+
+### Create aliases for really long directory paths
+
+Let's face it, a really long directory path hurts readability and can easily be aliased to something much more meaningful. Pure provides no such functionality, however, Zsh does!
+
+By enabling the Zsh option for named directories (`setopt AUTO_NAME_DIRS`) we can alias directories by assigning them to a variable.
+
+An example `.zshrc` with one aliased directory (`SUPERSECRET`):
+
+```zsh
+setopt AUTO_NAME_DIRS
+SUPERSECRET=$HOME/a/really/long/path/to/my/SecretProject
+
+prompt pure
+```
+
+And here's the result:
+
+```console
+~
+❯ cd $SUPERSECRET
+
+~SUPERSECRET
+❯ pwd
+/Users/myuser/a/really/long/path/to/my/SecretProject
+```
+
+As a bonus, you can enable cdable variables (`setopt CDABLE_VARS`). This allows us to omit the `$` when `cd`ing into the directory. We can now simply `cd SUPERSECRET`.
+
 ## Inspired
 
 ### [@sapegin](https://github.com/sapegin)’s Bash Prompt
