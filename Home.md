@@ -15,12 +15,12 @@ The above change would show a magenta `△` character by default, and a red `▲
 
 ### Show exit code of last command as a separate prompt character
 
-The prompt character still turns red if the last command didn't exit with 0, but adds another magenta ❯ to show that it was the previous command that failed. (psst my colors are different ;) )
+The prompt character still turns red if the last command didn't exit with 0, but adds another magenta `❯` to show that it was the previous command that failed.
 
-replace:
+Replace:
 `PROMPT='%(?.%F{magenta}.%F{red})❯%f '`
 
-with:
+With:
 `PROMPT='%(?.%F{magenta}.%F{red}❯%F{magenta})❯%f '`
 
 
