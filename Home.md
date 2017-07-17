@@ -15,10 +15,6 @@ The above change would show a magenta `△` character by default, and a red `▲
 
 ### Show exit code of last command as a separate prompt character
 
-<p align="center">
-<img width="500" alt="Prompt screenshot" src="https://dl.dropboxusercontent.com/s/u7fnv6ek79v7fg3/Screenshot%202013-10-01%2017.14.57.png?token_hash=AAEDfzElqU6g3hzD1hFlOxiexdVKW-a3KpdRKk7Rwh_g8g&amp;dl=1">
-</p>
-
 The prompt character still turns red if the last command didn't exit with 0, but adds another magenta ❯ to show that it was the previous command that failed. (psst my colors are different ;) )
 
 replace:
