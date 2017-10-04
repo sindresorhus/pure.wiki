@@ -127,6 +127,20 @@ And here's the result:
 
 As a bonus, you can enable cdable variables (`setopt CDABLE_VARS`). This allows us to omit the `$` when `cd`ing into the directory. We can now simply `cd SUPERSECRET`.
 
+### Single line prompt
+
+To display Pure as a single line prompt, add this to your `.zshrc`:
+
+```sh
+prompt pure
+prompt_newline='%666v'
+PROMPT=" $PROMPT"
+```
+
+![single line preview](https://cloud.githubusercontent.com/assets/147409/25740894/294b9c20-3191-11e7-947f-b3ac1597f69f.png)
+
+See [#228](https://github.com/sindresorhus/pure/issues/228)
+
 ## Inspired
 
 ### [@sapegin](https://github.com/sapegin)’s Bash Prompt
