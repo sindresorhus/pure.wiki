@@ -137,9 +137,27 @@ prompt_newline='%666v'
 PROMPT=" $PROMPT"
 ```
 
-![single line preview](https://cloud.githubusercontent.com/assets/147409/25740894/294b9c20-3191-11e7-947f-b3ac1597f69f.png)
+<p align="center">
+<img width="300" alt="Single line preview" src="https://cloud.githubusercontent.com/assets/147409/25740894/294b9c20-3191-11e7-947f-b3ac1597f69f.png">
+<p align="center">
 
-See [#228](https://github.com/sindresorhus/pure/issues/228)
+See [#228](https://github.com/sindresorhus/pure/issues/228).
+
+### Prefix prompt when logged in as root
+
+Add the following to the `root` users `.zshrc`:
+
+```
+# For completeness, start by closing the original %F{magenta} with %f.
+# The final %f will be added by the PROMPT definition.
+PURE_PROMPT_SYMBOL='%f%F{red}#%f %F{magenta}❯'
+```
+
+<p align="center">
+<img width="300" alt="Root prompt prefix" src="https://user-images.githubusercontent.com/4959702/36287141-069adcdc-1281-11e8-8f1e-3e84b75a2711.png">
+<p align="center">
+
+Originally suggested in [#378](https://github.com/sindresorhus/pure/pull/378).
 
 ## Inspired
 
