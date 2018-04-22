@@ -159,6 +159,20 @@ PURE_PROMPT_SYMBOL='%f%F{red}#%f %F{magenta}❯'
 
 Originally suggested in [#378](https://github.com/sindresorhus/pure/pull/378).
 
+### Show number of jobs in prompt
+
+```
+PROMPT='%(1j.[%j] .)%(?.%F{magenta}.%F{red})${PURE_PROMPT_SYMBOL:-❯}%f '
+```
+
+We're simply adding `%(1j.[%j] .)%` to the regular pure prompt.
+
+This works because `%(x.true.false)` is a test (just like we're doing with the prompt color `%(?.true.false)`. `%j` is something that expands to the number of jobs and and `%(j.t.f)` tests the number of jobs. With `1j` we are saying that if the number of jobs >= 1, the test is truthy which will produce the truthy value (`[%j] `), otherwise an empty string.
+
+<p align="center">
+<img width="300" alt="Number of jobs in prompt" src="https://user-images.githubusercontent.com/147409/39094376-1c91b454-4637-11e8-8506-dfa2ce01bd1c.png">
+<p align="center">
+
 ## Inspired
 
 ### [@sapegin](https://github.com/sapegin)’s Bash Prompt
