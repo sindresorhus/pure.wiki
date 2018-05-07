@@ -1,4 +1,4 @@
-# FAQ archive
+# FAQ Archive
 
 This page contains an archive of FAQs that are no longer frequent.
 
