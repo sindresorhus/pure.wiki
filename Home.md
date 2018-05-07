@@ -173,6 +173,19 @@ This works because `%(x.true.false)` is a test (just like we're doing with the p
 <img width="300" alt="Number of jobs in prompt" src="https://user-images.githubusercontent.com/147409/39094376-1c91b454-4637-11e8-8506-dfa2ce01bd1c.png">
 <p align="center">
 
+### Disable Pure terminal title updates
+
+Pure sets the title in an attempt to provide useful information to the user. However, this might not work for all users. Fortunately, the shell is dynamic, and you can override any function.
+
+```zsh
+# First, load Pure.
+prompt pure
+# Then, replace the set title function with an empty one.
+prompt_pure_set_title() {}
+```
+
+See: https://github.com/sindresorhus/pure/pull/383.
+
 ## Inspired
 
 ### [@sapegin](https://github.com/sapegin)’s Bash Prompt
