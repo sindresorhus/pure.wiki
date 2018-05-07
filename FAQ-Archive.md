@@ -1,5 +1,3 @@
-# FAQ Archive
-
 This page contains an archive of FAQs that are no longer frequent.
 
 ### I am stuck in a shell loop in my terminal that asks me to authenticate. What should I do?
