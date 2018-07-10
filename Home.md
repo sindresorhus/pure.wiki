@@ -51,15 +51,12 @@ Following [this guide](http://dougblack.io/words/zsh-vi-mode.html) I got the mod
 without Prezto.
 
 ```
-VIM_PROMPT="❯"
-PROMPT='%(?.%F{magenta}.%F{red})${VIM_PROMPT}%f '
-
 prompt_pure_update_vim_prompt() {
     zle || {
         print "error: pure_update_vim_prompt must be called when zle is active"
         return 1
     }
-    VIM_PROMPT=${${KEYMAP/vicmd/❮}/(main|viins)/❯}
+    PURE_PROMPT_SYMBOL=${${KEYMAP/vicmd/❮}/(main|viins)/❯}
     zle .reset-prompt
 }
 
