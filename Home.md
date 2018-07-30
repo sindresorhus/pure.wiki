@@ -23,52 +23,6 @@ Replace:
 With:
 `PROMPT='%(?.%F{magenta}.%F{red}❯%F{magenta})❯%f '`
 
-
-### Show current mode when using vi keybindings
-
-<p align="center">
-<img width="590" alt="Prompt screenshot" src="https://dl.dropboxusercontent.com/s/jkco703suin3n12/Screenshot%202013-10-16%2011.41.00.png?token_hash=AAGE5YbFhYNZ8lyoyPNWXVV9PC8W4-iVg4JtYx6QnO35rw&amp;dl=1">
-</p>
-
-Add in `prompt_pure_setup()`
-
-```
-zstyle ':prezto:module:editor:info:keymap:primary'   format "❯%f"
-zstyle ':prezto:module:editor:info:keymap:alternate' format "❮%f"
-```
-
-and change the `PROMPT` line to
-
-```
-PROMPT='%(?.%F{magenta}.%F{red})${editor_info[keymap]} '
-```
-
-_It works using [prezto](https://github.com/sorin-ionescu/prezto), still looking for a generic solution_
-
-#### A generic way of showing current mode in vi mode
-
-Following [this guide](http://dougblack.io/words/zsh-vi-mode.html) I got the mode prompt
-without Prezto.
-
-```
-prompt_pure_update_vim_prompt() {
-    zle || {
-        print "error: pure_update_vim_prompt must be called when zle is active"
-        return 1
-    }
-    PURE_PROMPT_SYMBOL=${${KEYMAP/vicmd/❮}/(main|viins)/❯}
-    zle .reset-prompt
-}
-
-function zle-line-init zle-keymap-select { 
-    prompt_pure_update_vim_prompt
-}
-zle -N zle-line-init
-zle -N zle-keymap-select
-```
-
-Put all of this code to your `.zshrc` or, if you do not wish to replace your `zle-line-init` and `zle-keymap-select` functions, you can choose to call `prompt_pure_update_vim_prompt` from them.
-
 ### Safer symbols
 
 Pure's default symbols are cool, but if you use a limited font such as [Inconsolata](http://www.levien.com/type/myfonts/inconsolata.html) (because hey, it does look good), you'll need to change them. These worked for [me](https://github.com/timdp) on Windows:
