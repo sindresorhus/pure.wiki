@@ -29,8 +29,8 @@ Pure's default symbols are cool, but if you use a limited font such as [Inconsol
 
 ```zsh
 PURE_PROMPT_SYMBOL='»'
-PURE_GIT_DOWN_ARROW='↑'
-PURE_GIT_UP_ARROW='↓'
+PURE_GIT_DOWN_ARROW='↓'
+PURE_GIT_UP_ARROW='↑'
 ```
 
 ### Show system time in prompt
