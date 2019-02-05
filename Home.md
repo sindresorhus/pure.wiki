@@ -137,6 +137,21 @@ prompt_pure_set_title() {}
 
 See: https://github.com/sindresorhus/pure/pull/383.
 
+### Show exit code of all (piped) commands in RPROMPT
+
+It's possible to use the `RPROMPT` to display some additional information, for example the output of `$pipestatus`.
+
+```zsh
+precmd_pipestatus() {
+	RPROMPT="${(j.|.)pipestatus}"
+}
+add-zsh-hook precmd precmd_pipestatus
+```
+
+<p align="center">
+<img width="400" alt="screen shot 2019-02-05 at 16 32 36" src="https://user-images.githubusercontent.com/147409/52280132-cda2a400-2963-11e9-8da6-353f60be3dbf.png">
+</p>
+
 ## Inspired
 
 ### [@sapegin](https://github.com/sapegin)’s Bash Prompt
