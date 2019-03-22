@@ -152,6 +152,16 @@ add-zsh-hook precmd precmd_pipestatus
 <img width="400" alt="screen shot 2019-02-05 at 16 32 36" src="https://user-images.githubusercontent.com/147409/52280132-cda2a400-2963-11e9-8da6-353f60be3dbf.png">
 </p>
 
+Hide when value is 0
+```
+precmd_pipestatus() {
+	RPROMPT="${(j.|.)pipestatus}"
+       if [[ ${(j.|.)pipestatus} = 0 ]]; then
+              RPROMPT=""
+       fi
+}
+```
+
 ## Inspired
 
 ### [@sapegin](https://github.com/sapegin)’s Bash Prompt
