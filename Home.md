@@ -137,6 +137,10 @@ prompt_pure_set_title() {}
 
 See: https://github.com/sindresorhus/pure/pull/383.
 
+### Wide cursor for VI command mode
+
+See [this example](https://github.com/kutsan/dotfiles/blob/246594513fa954640c4286195ce05502cd247f62/.zsh/config/prompt.zsh#L10-L24).
+
 ### Show exit code of all (piped) commands in RPROMPT
 
 It's possible to use the `RPROMPT` to display some additional information, for example the output of `$pipestatus`.
