@@ -29,7 +29,7 @@ This page contains ports and remakes of Pure for other shells.
 ## [@rafaelrinaldi](https://github.com/rafaelrinaldi)'s Fish Prompt
 
 <p align="center">
-<img width="590" src="https://raw.githubusercontent.com/rafaelrinaldi/pure/master/screenshot.png">
+<img width="590" src="https://camo.githubusercontent.com/7ad361e222e96a9302914c6efdb7dd23a42ee6dd/68747470733a2f2f692e696d6775722e636f6d2f424878556f68522e706e67">
 </p>
 
 [`pure`](https://github.com/rafaelrinaldi/pure) is a direct port of [the original `pure` theme](https://github.com/sindresorhus/pure) to [fish shell](http://fishshell.com).  
