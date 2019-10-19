@@ -2,7 +2,7 @@
 
 Looking to spice up Pure or find inspiration for a new look? Look no further! Here are listed some predefined custom color schemes that can be used with Pure.
 
-(Psst. If you're terminal doesn't support hex colors, some of these themes may require loading the `zsh/nearcolor` module, check out the [RGB colors](https://github.com/sindresorhus/pure#rgb-colors)-section in the readme.)
+(Psst. If youre terminal doesn't support hex colors, you may need to load the `zsh/nearcolor` module, check out the [RGB colors](https://github.com/sindresorhus/pure#rgb-colors)-section in the readme for more info.)
 
 ## Halloween 🎃
 
