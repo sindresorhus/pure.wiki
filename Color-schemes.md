@@ -41,6 +41,7 @@ typeset -A pure_halloween_scheme=(
 ### Apply the halloween color scheme
 
 ```zsh
+zmodload zsh/nearcolor
 zstyle :prompt:pure:execution_time      color $pure_halloween_scheme[color3]
 zstyle :prompt:pure:git:arrow           color $pure_halloween_scheme[color5]
 zstyle :prompt:pure:git:branch          color $pure_halloween_scheme[color2]
