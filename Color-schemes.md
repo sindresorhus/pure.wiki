@@ -2,6 +2,8 @@
 
 Looking to spice up Pure or find inspiration for a new look? Look no further! Here are listed some predefined custom color schemes that can be used with Pure.
 
+(Psst. Some of these themes may require loading the `zsh/nearcolor` module, check out the [RGB colors](https://github.com/sindresorhus/pure#rgb-colors)-section in the readme.)
+
 ## Halloween 🎃
 
 Is it that time of the year? Are you feeling spooky 👻?
