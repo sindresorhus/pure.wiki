@@ -2,7 +2,7 @@
 
 Looking to spice up Pure or find inspiration for a new look? Look no further! Here are listed some predefined custom color schemes that can be used with Pure.
 
-(Psst. Some of these themes may require loading the `zsh/nearcolor` module, check out the [RGB colors](https://github.com/sindresorhus/pure#rgb-colors)-section in the readme.)
+(Psst. If you're terminal doesn't support hex colors, some of these themes may require loading the `zsh/nearcolor` module, check out the [RGB colors](https://github.com/sindresorhus/pure#rgb-colors)-section in the readme.)
 
 ## Halloween 🎃
 
@@ -41,7 +41,6 @@ typeset -A pure_halloween_scheme=(
 ### Apply the halloween color scheme
 
 ```zsh
-zmodload zsh/nearcolor
 zstyle :prompt:pure:execution_time      color $pure_halloween_scheme[color3]
 zstyle :prompt:pure:git:arrow           color $pure_halloween_scheme[color5]
 zstyle :prompt:pure:git:branch          color $pure_halloween_scheme[color2]
