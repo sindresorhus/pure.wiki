@@ -181,3 +181,17 @@ precmd_pipestatus() {
        fi
 }
 ```
+
+Use the pure error color for the pipestatus
+```
+# show red exit code on right
+precmd_pipestatus() {
+  local exitcodes="${(j.|.)pipestatus}"
+  if [[ "$exitcodes" != "0" ]]; then
+    RPROMPT="%F{$prompt_pure_colors[prompt:error]}[$exitcodes]%f"
+  else
+    RPROMPT=
+  fi
+}
+add-zsh-hook precmd precmd_pipestatus
+```
