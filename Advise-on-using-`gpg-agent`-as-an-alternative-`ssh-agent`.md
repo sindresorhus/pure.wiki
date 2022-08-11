@@ -1,4 +1,4 @@
-# Adivise for users of `gpg-agent` as an alternative `ssh-agent`
+# Advise for users of `gpg-agent` as an alternative `ssh-agent`
 
 If you have a setup where `gpg-agent` with `pinentry-ncurses` is your ssh keys manager for `ssh` and `git` (see [gpg-agent/SSH_agent](https://wiki.archlinux.org/title/GnuPG#SSH_agent)); Then make sure to have `ssh` always update the tty where `gpg-agent` reads input from by adding the following line to your `ssh` config file `~/.ssh/config`
 
