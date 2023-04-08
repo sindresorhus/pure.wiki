@@ -85,16 +85,17 @@ As a bonus, you can enable cdable variables (`setopt CDABLE_VARS`). This allows 
 To display Pure as a single line prompt, add this to your `.zshrc`:
 
 ```sh
+print() {
+  [ 0 -eq $# -a "prompt_pure_precmd" = "${funcstack[-1]}" ] || builtin print "$@";
+}
 prompt pure
-prompt_newline='%666v'
-PROMPT=" $PROMPT"
 ```
 
 <p align="center">
 <img width="300" alt="Single line preview" src="https://cloud.githubusercontent.com/assets/147409/25740894/294b9c20-3191-11e7-947f-b3ac1597f69f.png">
 <p align="center">
 
-See [#228](https://github.com/sindresorhus/pure/issues/228).
+See [#509](https://github.com/sindresorhus/pure/issues/509#issuecomment-641001784).
 
 ## Prefix prompt when logged in as root
 
