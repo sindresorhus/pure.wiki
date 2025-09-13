@@ -90,9 +90,23 @@ PROMPT=" $PROMPT"
 
 <p align="center">
 <img width="300" alt="Single line preview" src="https://cloud.githubusercontent.com/assets/147409/25740894/294b9c20-3191-11e7-947f-b3ac1597f69f.png">
-<p align="center">
+</p>
 
 See [#228](https://github.com/sindresorhus/pure/issues/228).
+
+## No newline between prompts
+
+```zsh
+print() {
+  [[ $# -eq 0 && ${funcstack[-1]} = prompt_pure_precmd ]] || builtin print "$@"
+}
+```
+
+<p align="center">
+<img width="881" height="241" alt="image" src="https://github.com/user-attachments/assets/c344927c-531d-4255-b366-d855f3749ebc" />
+</p>
+
+See [#509](https://github.com/sindresorhus/pure/issues/509#issuecomment-641001784).
 
 ## Prefix prompt when logged in as root
 
@@ -106,7 +120,7 @@ PURE_PROMPT_SYMBOL='%f%F{red}#%f %F{magenta}❯'
 
 <p align="center">
 <img width="300" alt="Root prompt prefix" src="https://user-images.githubusercontent.com/4959702/36287141-069adcdc-1281-11e8-8f1e-3e84b75a2711.png">
-<p align="center">
+</p>
 
 Originally suggested in [#378](https://github.com/sindresorhus/pure/pull/378).
 
@@ -122,7 +136,7 @@ This works because `%(x.true.false)` is a test (just like we're doing with the p
 
 <p align="center">
 <img width="300" alt="Number of jobs in prompt" src="https://user-images.githubusercontent.com/147409/39094376-1c91b454-4637-11e8-8506-dfa2ce01bd1c.png">
-<p align="center">
+</p>
 
 ## Disable Pure terminal title updates
 
