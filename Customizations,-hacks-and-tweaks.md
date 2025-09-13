@@ -8,7 +8,7 @@ By default, pure only changes the color of the prompt symbol. You can change thi
 
 `.zshrc`:
 
-```shell
+```zsh
 prompt pure
 PROMPT='%(?.%F{magenta}△.%F{red}▲)%f '
 ```
@@ -19,11 +19,9 @@ The above change would show a magenta `△` character by default, and a red `▲
 
 The prompt character still turns red if the last command didn't exit with 0, but adds another magenta `❯` to show that it was the previous command that failed.
 
-Replace:
-`PROMPT='%(?.%F{magenta}.%F{red})❯%f '`
+Replace: `PROMPT='%(?.%F{magenta}.%F{red})❯%f '`
 
-With:
-`PROMPT='%(?.%F{magenta}.%F{red}❯%F{magenta})❯%f '`
+With: `PROMPT='%(?.%F{magenta}.%F{red}❯%F{magenta})❯%f '`
 
 ## Safer symbols
 
@@ -80,28 +78,11 @@ And here's the result:
 
 As a bonus, you can enable cdable variables (`setopt CDABLE_VARS`). This allows us to omit the `$` when `cd`ing into the directory. We can now simply `cd SUPERSECRET`.
 
-## Single line prompt
-
-To display Pure as a single line prompt, add this to your `.zshrc`:
-
-```sh
-print() {
-  [ 0 -eq $# -a "prompt_pure_precmd" = "${funcstack[-1]}" ] || builtin print "$@";
-}
-prompt pure
-```
-
-<p align="center">
-<img width="300" alt="Single line preview" src="https://cloud.githubusercontent.com/assets/147409/25740894/294b9c20-3191-11e7-947f-b3ac1597f69f.png">
-<p align="center">
-
-See [#509](https://github.com/sindresorhus/pure/issues/509#issuecomment-641001784).
-
 ## Prefix prompt when logged in as root
 
 Add the following to the `root` users `.zshrc`:
 
-```
+```zsh
 # For completeness, start by closing the original %F{magenta} with %f.
 # The final %f will be added by the PROMPT definition.
 PURE_PROMPT_SYMBOL='%f%F{red}#%f %F{magenta}❯'
@@ -115,7 +96,7 @@ Originally suggested in [#378](https://github.com/sindresorhus/pure/pull/378).
 
 ## Show number of jobs in prompt
 
-```
+```zsh
 PROMPT='%(1j.[%j] .)%(?.%F{magenta}.%F{red})${PURE_PROMPT_SYMBOL:-❯}%f '
 ```
 
@@ -173,8 +154,9 @@ add-zsh-hook precmd precmd_pipestatus
 <img width="400" alt="screen shot 2019-02-05 at 16 32 36" src="https://user-images.githubusercontent.com/147409/52280132-cda2a400-2963-11e9-8da6-353f60be3dbf.png">
 </p>
 
-Hide when value is 0
-```
+Hide when value is 0:
+
+```zsh
 precmd_pipestatus() {
 	RPROMPT="${(j.|.)pipestatus}"
        if [[ ${(j.|.)pipestatus} = 0 ]]; then
@@ -183,8 +165,9 @@ precmd_pipestatus() {
 }
 ```
 
-Use the pure error color for the pipestatus
-```
+Use the pure error color for the pipestatus:
+
+```zsh
 # show red exit code on right
 precmd_pipestatus() {
   local exitcodes="${(j.|.)pipestatus}"
