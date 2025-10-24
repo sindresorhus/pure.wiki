@@ -26,16 +26,17 @@ This page contains ports and remakes of Pure for other shells.
 
 [Purity](https://github.com/therealklanni/purity) is my own spin on Pure. It favors a more compact current working directory, important details on the main prompt line, and extra Git indicators (modified, staged, deleted, renamed, unmerged, and untracked items) in addition to the unique features of Pure (namely: the "pull ready" indicator and execution time feedback).
 
-## [@rafaelrinaldi](https://github.com/rafaelrinaldi)'s Fish Prompt
+## 🐟 [pure](https://github.com/pure-fish/pure)'s Fish Prompt
 
-<p align="center">
-<img width="590" src="https://camo.githubusercontent.com/7ad361e222e96a9302914c6efdb7dd23a42ee6dd/68747470733a2f2f692e696d6775722e636f6d2f424878556f68522e706e67">
-</p>
+<div align=center>
+  <a href="https://user-images.githubusercontent.com/13354491/51189594-6b6cfb00-18f1-11e9-9e4f-7d0f2cb52ac9.png" target=blank><img width=45% src=https://user-images.githubusercontent.com/13354491/51189594-6b6cfb00-18f1-11e9-9e4f-7d0f2cb52ac9.png alt="Pure with dark colorscheme"></a>
+  <a href="https://user-images.githubusercontent.com/13354491/51189552-55f7d100-18f1-11e9-8edd-74e303fe5e1f.png" target=blank><img width=45% src=https://user-images.githubusercontent.com/13354491/51189552-55f7d100-18f1-11e9-8edd-74e303fe5e1f.png alt="Pure with light colorscheme"></a>
+</div>
 
-[`pure`](https://github.com/rafaelrinaldi/pure) is a direct port of [the original `pure` theme](https://github.com/sindresorhus/pure) to [fish shell](http://fishshell.com).  
+A long-standing port of [the original `pure` theme](https://github.com/sindresorhus/pure) to [fish shell](http://fishshell.com). It's maintained by [@edouard-lopez](https://github.com/edouard-lopez) and was POC-ed by [@rafaelrinaldi](https://github.com/rafaelrinaldi). After a few years, it was [transferred to the `pure-fish` organization](https://github.com/pure-fish/pure/issues/249).
 
-It's fast and implements all the features available on the original version, including symbols, colors and indicators (Git repository info, previous command execution time with threshold, and so on).
+It's fast and implements all the features available on the original version, including symbols, colours and indicators (Git repository info, previous command execution time with threshold, and so on) plus some new features (`k8s`, `AWS`, `python`, `nix`, etc.). And there is a [nice documentation ✨](https://pure-fish.github.io/pure/)!
 
-Although the screenshot shows a light Terminal theme, it also works well with dark themes.
+As the screenshots show, it supports both a light and dark themes.
 
-<sup>Free to [open an issue](https://github.com/rafaelrinaldi/pure/issues/new?title=%F0%9F%8D%95) to help me improve the theme.</sup>
+<sup>Free to [open an issue](https://github.com/pure-fish/pure/issues/new?title=🦄+from+zsh) to help me improve the project.</sup>
