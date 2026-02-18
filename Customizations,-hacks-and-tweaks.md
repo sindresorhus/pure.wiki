@@ -4,16 +4,16 @@ This page contains customizations, hacks and tweaks for changing how Pure looks 
 
 ## Use different prompt symbol for non-zero exit codes
 
-By default, pure only changes the color of the prompt symbol. You can change this behavior by modifying `PROMPT` after `pure` has been initialized in your `.zshrc`.
+By default, pure only changes the color of the prompt symbol. You can change this behavior by modifying `PURE_PROMPT_SYMBOL` after `pure` has been initialized in your `.zshrc`.
 
 `.zshrc`:
 
 ```zsh
 prompt pure
-PROMPT='%(?.%F{magenta}△.%F{red}▲)%f '
+PURE_PROMPT_SYMBOL='%(?.%F{magenta}△.%F{red}▲)%f '
 ```
 
-The above change would show a magenta `△` character by default, and a red `▲` when there is a non-zero exit status. This works because `pure` initialised `PROMPT` only once, so you are free to modify it afterwards.
+The above change would show a magenta `△` character by default, and a red `▲` when there is a non-zero exit status.
 
 ## Show exit code of last command as a separate prompt character
 
