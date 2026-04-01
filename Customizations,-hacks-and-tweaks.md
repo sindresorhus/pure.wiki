@@ -85,7 +85,6 @@ To display Pure as a single line prompt, add this to your `.zshrc`:
 ```sh
 prompt pure
 prompt_newline='%666v'
-PROMPT=" $PROMPT"
 ```
 
 <p align="center">
